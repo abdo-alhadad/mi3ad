@@ -1,0 +1,11 @@
+name = "mi3ad"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mi3ad"
+database_id = "32307bd5-c216-4edd-af71-15b504d61502"
+
+[observability]
+enabled = true

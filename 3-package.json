@@ -1,0 +1,15 @@
+{
+  "name": "mi3ad",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Appointment booking for a small clinic: React front end, Cloudflare Worker API, D1 database",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute mi3ad --local --file=schema.sql",
+    "db:init:remote": "wrangler d1 execute mi3ad --remote --file=schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
