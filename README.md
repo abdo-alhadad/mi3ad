@@ -7,6 +7,7 @@ Reload the page and the slot is still taken by the same person.
 - Live app: https://mi3ad.maracana-coffee.workers.dev/
 - Demo video: [demo.mp4](demo.mp4)
 - Screenshot: [screenshot.png](screenshot.png)
+- - Deployed from `main` by Cloudflare Workers Builds.
 
 ## What it does
 
